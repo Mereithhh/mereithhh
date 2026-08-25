@@ -1,14 +1,15 @@
 <h1 align="center">Hi 👋 I'm mereith</h1>
 
 <p align="center">
-  AI Research Scientist at <a href="https://apodex.ai">Apodex</a> — based in Singapore 🇸🇬<br>
+  AI Research Scientist at <a href="https://www.apodex.com">Apodex</a> — based in Singapore 🇸🇬<br>
   AI productization &amp; platform engineering: getting model capabilities into<br>
-  our products and API platform, and keeping them healthy after they ship.
+  our products and API platform, and keeping them healthy, observable and<br>
+  affordable once they ship.
 </p>
 
 <p align="center">
   <a href="https://wanglu.cv"><img alt="Blog" src="https://img.shields.io/badge/blog-wanglu.cv-2d3b42?style=flat-square&labelColor=070a0e&color=34e2c4"></a>
-  <a href="https://apodex.ai"><img alt="Apodex" src="https://img.shields.io/badge/%40-Apodex-34e2c4?style=flat-square&labelColor=070a0e&color=238b7b"></a>
+  <a href="https://www.apodex.com"><img alt="Apodex" src="https://img.shields.io/badge/%40-Apodex-34e2c4?style=flat-square&labelColor=070a0e&color=238b7b"></a>
   <a href="https://github.com/Mereithhh?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMereithhh&query=%24.public_repos&label=public%20repos&style=flat-square&labelColor=070a0e&color=238b7b"></a>
   <a href="https://www.linkedin.com/in/mereith"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-mereith-238b7b?style=flat-square&logo=linkedin&logoColor=white&labelColor=070a0e"></a>
   <a href="https://github.com/Mereithhh?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/Mereithhh?style=flat-square&labelColor=070a0e&color=238b7b"></a>
@@ -19,8 +20,9 @@
 ### About me
 
 - 🇸🇬 &nbsp;Moved to **Singapore** for work. Previously Beijing.
-- 🔭 &nbsp;Day job at [**Apodex**](https://apodex.ai): **AI productization & platform engineering** — bringing model capabilities into our products and API platform, and pushing them toward real commercial use.
-- 🛠️ &nbsp;I also build part of our internal platform infrastructure, own monitoring and reliability for models once they are live, and handle external technical communication for the product & API platform.
+- 🔭 &nbsp;Day job at [**Apodex**](https://www.apodex.com): **AI productization & platform engineering** — bringing model capabilities into our products and API platform, and pushing them toward real commercial use.
+- 🛠️ &nbsp;Hands-on, that means: model deployment & serving infra, our **LLM gateway**, part of the internal platform infrastructure, post-launch monitoring and reliability, cost observability for our products, and part of the eval work.
+- 🗣️ &nbsp;I also handle external technical communication and partnerships for the product & API platform.
 - 🤖 &nbsp;My workflow went **AI-native** — see below, it's the biggest change of the last year.
 - 🔧 &nbsp;Mostly **Go / Python / TypeScript**, plus far too much YAML.
 - 🏠 &nbsp;Off the clock: homelab tinkerer, and small self-hosted tools that make my own days better.
