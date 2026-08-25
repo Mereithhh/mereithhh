@@ -2,8 +2,8 @@
 
 <p align="center">
   AI Research Scientist at <a href="https://apodex.ai">Apodex</a> — based in Singapore 🇸🇬<br>
-  I keep our LLM services alive: inference infra, gateways, chat backends, evals,<br>
-  and the cost of all of it. Plus small tools that make my own days better.
+  AI productization &amp; platform engineering: getting model capabilities into<br>
+  our products and API platform, and keeping them healthy after they ship.
 </p>
 
 <p align="center">
@@ -19,10 +19,11 @@
 ### About me
 
 - 🇸🇬 &nbsp;Moved to **Singapore** for work. Previously Beijing.
-- 🔭 &nbsp;Day job at [**Apodex**](https://apodex.ai): LLM inference & gateway infra, chat backends, evals, and keeping the observability and the bill under control on Kubernetes.
+- 🔭 &nbsp;Day job at [**Apodex**](https://apodex.ai): **AI productization & platform engineering** — bringing model capabilities into our products and API platform, and pushing them toward real commercial use.
+- 🛠️ &nbsp;I also build part of our internal platform infrastructure, own monitoring and reliability for models once they are live, and handle external technical communication for the product & API platform.
 - 🤖 &nbsp;My workflow went **AI-native** — see below, it's the biggest change of the last year.
 - 🔧 &nbsp;Mostly **Go / Python / TypeScript**, plus far too much YAML.
-- 🏠 &nbsp;Homelab tinkerer. I like self-hosting things and then over-engineering them.
+- 🏠 &nbsp;Off the clock: homelab tinkerer, and small self-hosted tools that make my own days better.
 - ⚡ &nbsp;Coding is still fun.
 
 ---
