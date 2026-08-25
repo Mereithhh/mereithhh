@@ -2,9 +2,8 @@
 
 <p align="center">
   AI Research Scientist at <a href="https://www.apodex.com">Apodex</a> — based in Singapore 🇸🇬<br>
-  AI productization &amp; platform engineering: getting model capabilities into<br>
-  our products and API platform, and keeping them healthy, observable and<br>
-  affordable once they ship.
+  I get model capabilities into our products and API platform, and keep them<br>
+  healthy, observable and affordable once they ship.
 </p>
 
 <p align="center">
@@ -20,7 +19,7 @@
 ### About me
 
 - 🇸🇬 &nbsp;Moved to **Singapore** for work. Previously Beijing.
-- 🔭 &nbsp;**AI Research Scientist** at [**Apodex**](https://www.apodex.com) — AI productization & platform engineering: bringing model capabilities into our products and API platform, and pushing them toward real commercial use.
+- 🔭 &nbsp;**AI Research Scientist** at [**Apodex**](https://www.apodex.com) — bringing model capabilities into our products and API platform, and pushing them toward real commercial use.
 - 🛠️ &nbsp;Hands-on, that means: model deployment & serving infra, our **LLM gateway**, part of the internal platform infrastructure, post-launch monitoring and reliability, cost observability for our products, and part of the eval work.
 - 🗣️ &nbsp;I also handle external technical communication and partnerships for the product & API platform.
 - ⭐ &nbsp;My self-hosted tools have picked up **5k+ stars**. People quietly running them on their own servers is the metric I actually care about.
