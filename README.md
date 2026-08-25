@@ -20,7 +20,7 @@
 ### About me
 
 - 🇸🇬 &nbsp;Moved to **Singapore** for work. Previously Beijing.
-- 🔭 &nbsp;Day job at [**Apodex**](https://www.apodex.com): **AI productization & platform engineering** — bringing model capabilities into our products and API platform, and pushing them toward real commercial use.
+- 🔭 &nbsp;**AI Research Scientist** at [**Apodex**](https://www.apodex.com) — AI productization & platform engineering: bringing model capabilities into our products and API platform, and pushing them toward real commercial use.
 - 🛠️ &nbsp;Hands-on, that means: model deployment & serving infra, our **LLM gateway**, part of the internal platform infrastructure, post-launch monitoring and reliability, cost observability for our products, and part of the eval work.
 - 🗣️ &nbsp;I also handle external technical communication and partnerships for the product & API platform.
 - ⭐ &nbsp;My self-hosted tools have picked up **5k+ stars**. People quietly running them on their own servers is the metric I actually care about.
