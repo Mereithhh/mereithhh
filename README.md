@@ -23,6 +23,7 @@
 - 🔭 &nbsp;Day job at [**Apodex**](https://www.apodex.com): **AI productization & platform engineering** — bringing model capabilities into our products and API platform, and pushing them toward real commercial use.
 - 🛠️ &nbsp;Hands-on, that means: model deployment & serving infra, our **LLM gateway**, part of the internal platform infrastructure, post-launch monitoring and reliability, cost observability for our products, and part of the eval work.
 - 🗣️ &nbsp;I also handle external technical communication and partnerships for the product & API platform.
+- ⭐ &nbsp;My self-hosted tools have picked up **5k+ stars**. People quietly running them on their own servers is the metric I actually care about.
 - 🤖 &nbsp;My workflow went **AI-native** — see below, it's the biggest change of the last year.
 - 🔧 &nbsp;Mostly **Go / Python / TypeScript**, plus far too much YAML.
 - 🏠 &nbsp;Off the clock: homelab tinkerer, and small self-hosted tools that make my own days better.
@@ -61,14 +62,14 @@ the surrounding system — context, verification, and the panel you steer it all
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Mereithhh/vanblog">VanBlog</a></h4>
-      <p>A clean, practical, elegant self-hosted blogging system. One container, batteries included.</p>
+      <p>A clean, practical, elegant self-hosted blogging system. One container, batteries included — and the most widely used thing I have built.</p>
       <p><img alt="Stars" src="https://img.shields.io/github/stars/Mereithhh/vanblog?style=flat-square&labelColor=070a0e&color=2d3b42"></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Mereithhh/van-nav">van-nav</a></h4>
-      <p>A lightweight navigation site for all your services. Single-binary deploy, browser extension included.</p>
+      <p>A lightweight navigation site that pulls all your services into one page. Single-binary deploy, browser extension included.</p>
       <p><img alt="Stars" src="https://img.shields.io/github/stars/Mereithhh/van-nav?style=flat-square&labelColor=070a0e&color=2d3b42"></p>
     </td>
     <td width="50%" valign="top">
