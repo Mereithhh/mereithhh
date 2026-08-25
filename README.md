@@ -1,34 +1,96 @@
+<h1 align="center">Hi 👋 I'm mereith</h1>
 
-<!--
-**Mereithhh/mereithhh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Backend &amp; infra engineer at <a href="https://apodex.ai">Apodex</a> — based in Singapore 🇸🇬<br>
+  I keep LLM services running, and I build small tools that make my own days better.
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mereithhh&show_icons=true&locale=en&layout=compact" alt="mereithhh" /></p>
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://wanglu.cv"><img alt="Blog" src="https://img.shields.io/badge/blog-wanglu.cv-2d3b42?style=flat-square&labelColor=070a0e&color=34e2c4"></a>
+  <a href="https://apodex.ai"><img alt="Apodex" src="https://img.shields.io/badge/%40-Apodex-34e2c4?style=flat-square&labelColor=070a0e&color=238b7b"></a>
+  <a href="https://github.com/Mereithhh?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMereithhh&query=%24.public_repos&label=public%20repos&style=flat-square&labelColor=070a0e&color=238b7b"></a>
+  <a href="https://www.linkedin.com/in/mereith"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-mereith-238b7b?style=flat-square&logo=linkedin&logoColor=white&labelColor=070a0e"></a>
+  <a href="https://github.com/Mereithhh?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/Mereithhh?style=flat-square&labelColor=070a0e&color=238b7b"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning rust and golang. ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
 
-Hi 👋, I'm Mereithhh (in fact mereith is my usual name but was taken). A coder from China.
+### About me
 
-- 🔭 I’m currently working as a fullstack engineer for a start-up AI company.
-- 🔧 Recently I usually use Golang/Python/TypeScript.
-- ⚡ I am interested in most things about technology and coding.
-- 🌱 I’m currently learning algorithm.
-- 🤔 I like tossing and I am keen to build a homelab at home. 
-- ⚡️ Coding is fun.
- 
-Recently I did a personal blogging project called "VanBlog", sorry for not doing the English version due to energy reasons, I will finish this asap. If you are interested, welcome to communicate with me :)
+- 🇸🇬 &nbsp;Moved to **Singapore** for work. Previously Beijing.
+- 🔭 &nbsp;Day job at [**Apodex**](https://apodex.ai): LLM inference & gateway infra, chat backends, observability and cost control on Kubernetes.
+- 🤖 &nbsp;My workflow went **AI-native** — see below, it's the biggest change of the last year.
+- 🔧 &nbsp;Mostly **Go / Python / TypeScript**, plus far too much YAML.
+- 🏠 &nbsp;Homelab tinkerer. I like self-hosting things and then over-engineering them.
+- ⚡ &nbsp;Coding is still fun.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.gatsbyjs.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="hexo.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/hexoio/hexoio-icon.svg" alt="hexo" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://vuepress.vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/AliasIO/wappalyzer/master/src/drivers/webextension/images/icons/VuePress.svg" alt="vuepress" width="40" height="40"/> </a> </p>
+---
 
+### 🤖 Working AI-native
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mereithhh&show_icons=true&locale=en&theme=dark" alt="mereithhh" /></p>
+I no longer write most code line by line. I **orchestrate coding agents**: describe the
+outcome, let agents fan out across a repo, review the diff, keep the taste and the
+architecture calls for myself. Reviewing, specifying and verifying became the job;
+typing became an implementation detail.
 
+That shift is also what I build for now — [**Very Happy**](https://github.com/Mereithhh/very-happy)
+came out of wanting to run those agents from anywhere, not just from the laptop they
+happen to be installed on.
+
+I'm genuinely curious what this looks like in one or two years. My bet: the unit of work
+stops being "a commit" and becomes "an intent", and the interesting engineering moves to
+the surrounding system — context, verification, and the panel you steer it all from.
+
+---
+
+### 🚀 Things I built
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>✨ <a href="https://github.com/Mereithhh/very-happy">very-happy</a></h4>
+      <p>One open command panel for every machine and agent you control. Run Claude Code / Codex sessions and real terminals from a phone, tablet or browser — sessions, status, files and tasks in one place. Cloud or self-hosted, MIT.</p>
+      <p>
+        <a href="https://veryhappy.dev/welcome"><img alt="Live" src="https://img.shields.io/badge/live-veryhappy.dev-34e2c4?style=flat-square&labelColor=070a0e&color=238b7b"></a>
+        <img alt="Stars" src="https://img.shields.io/github/stars/Mereithhh/very-happy?style=flat-square&labelColor=070a0e&color=2d3b42">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Mereithhh/vanblog">VanBlog</a></h4>
+      <p>A clean, practical, elegant self-hosted blogging system. One container, batteries included.</p>
+      <p><img alt="Stars" src="https://img.shields.io/github/stars/Mereithhh/vanblog?style=flat-square&labelColor=070a0e&color=2d3b42"></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Mereithhh/van-nav">van-nav</a></h4>
+      <p>A lightweight navigation site for all your services. Single-binary deploy, browser extension included.</p>
+      <p><img alt="Stars" src="https://img.shields.io/github/stars/Mereithhh/van-nav?style=flat-square&labelColor=070a0e&color=2d3b42"></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Mereithhh/van-hub">van-hub</a></h4>
+      <p>Self-hosted aggregation platform that embeds pages inline — a nice internal tool portal for a team.</p>
+      <p><img alt="Stars" src="https://img.shields.io/github/stars/Mereithhh/van-hub?style=flat-square&labelColor=070a0e&color=2d3b42"></p>
+    </td>
+  </tr>
+</table>
+
+<sub>Smaller things: <a href="https://github.com/Mereithhh/tcp-cal">tcp-cal</a> (TCP buffer / BDP calculator) ·
+<a href="https://github.com/Mereithhh/ssh-configer">ssh-configer</a> (visual SSH config editor) ·
+<a href="https://github.com/Mereithhh/realtime-salary">realtime-salary</a> ·
+<a href="https://github.com/Mereithhh/tagger">tagger</a> (git-tag version bumper)</sub>
+
+---
+
+### 🧰 Tools of the trade
+
+<p align="center">
+  <img alt="Languages and tools" src="https://skillicons.dev/icons?i=go,python,ts,js,react,nextjs,nodejs,nestjs,tailwind,rust&theme=dark&perline=10">
+</p>
+<p align="center">
+  <img alt="Infra and data" src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,aws,grafana,prometheus,redis,postgres,mongodb&theme=dark&perline=10">
+</p>
+
+---
+
+<p align="center"><sub>Reach me via <a href="https://wanglu.cv">wanglu.cv</a> — always happy to talk about agents, infra, or self-hosting.</sub></p>
