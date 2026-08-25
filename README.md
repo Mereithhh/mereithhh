@@ -1,8 +1,9 @@
 <h1 align="center">Hi 👋 I'm mereith</h1>
 
 <p align="center">
-  Backend &amp; infra engineer at <a href="https://apodex.ai">Apodex</a> — based in Singapore 🇸🇬<br>
-  I keep LLM services running, and I build small tools that make my own days better.
+  AI Research Scientist at <a href="https://apodex.ai">Apodex</a> — based in Singapore 🇸🇬<br>
+  I keep our LLM services alive: inference infra, gateways, chat backends, evals,<br>
+  and the cost of all of it. Plus small tools that make my own days better.
 </p>
 
 <p align="center">
@@ -18,7 +19,7 @@
 ### About me
 
 - 🇸🇬 &nbsp;Moved to **Singapore** for work. Previously Beijing.
-- 🔭 &nbsp;Day job at [**Apodex**](https://apodex.ai): LLM inference & gateway infra, chat backends, observability and cost control on Kubernetes.
+- 🔭 &nbsp;Day job at [**Apodex**](https://apodex.ai): LLM inference & gateway infra, chat backends, evals, and keeping the observability and the bill under control on Kubernetes.
 - 🤖 &nbsp;My workflow went **AI-native** — see below, it's the biggest change of the last year.
 - 🔧 &nbsp;Mostly **Go / Python / TypeScript**, plus far too much YAML.
 - 🏠 &nbsp;Homelab tinkerer. I like self-hosting things and then over-engineering them.
