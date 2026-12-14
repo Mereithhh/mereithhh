@@ -7,7 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://wanglu.cv"><img alt="Blog" src="https://img.shields.io/badge/blog-wanglu.cv-2d3b42?style=flat-square&labelColor=070a0e&color=34e2c4"></a>
+  <a href="https://wanglu.cv"><img alt="Homepage" src="https://img.shields.io/badge/homepage-wanglu.cv-2d3b42?style=flat-square&labelColor=070a0e&color=34e2c4"></a>
+  <a href="https://www.mereith.com"><img alt="Blog" src="https://img.shields.io/badge/blog-mereith.com-2d3b42?style=flat-square&labelColor=070a0e&color=34e2c4"></a>
   <a href="https://www.apodex.com"><img alt="Apodex" src="https://img.shields.io/badge/%40-Apodex-34e2c4?style=flat-square&labelColor=070a0e&color=238b7b"></a>
   <a href="https://github.com/Mereithhh?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMereithhh&query=%24.public_repos&label=public%20repos&style=flat-square&labelColor=070a0e&color=238b7b"></a>
   <a href="https://www.linkedin.com/in/mereith"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-mereith-238b7b?style=flat-square&logo=linkedin&logoColor=white&labelColor=070a0e"></a>
@@ -18,7 +19,7 @@
 
 ### About me
 
-- 🇸🇬 &nbsp;Moved to **Singapore** for work. Previously Beijing.
+- 🇸🇬 &nbsp;Based in **Singapore**.
 - 🔭 &nbsp;**AI Research Scientist** at [**Apodex**](https://www.apodex.com) — bringing model capabilities into our products and API platform, and pushing them toward real commercial use.
 - 🛠️ &nbsp;Hands-on, that means: model deployment & serving infra, our **LLM gateway**, part of the internal platform infrastructure, post-launch monitoring and reliability, cost observability for our products, and part of the eval work.
 - 🗣️ &nbsp;I also handle external technical communication and partnerships for the product & API platform.
@@ -61,8 +62,11 @@ the surrounding system — context, verification, and the panel you steer it all
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Mereithhh/vanblog">VanBlog</a></h4>
-      <p>A clean, practical, elegant self-hosted blogging system. One container, batteries included — and the most widely used thing I have built.</p>
-      <p><img alt="Stars" src="https://img.shields.io/github/stars/Mereithhh/vanblog?style=flat-square&labelColor=070a0e&color=2d3b42"></p>
+      <p>A clean, self-hosted blogging engine &amp; headless CMS. Single-container SQLite, dual-mode Markdown / rich-text editor, built-in MCP &amp; WebMCP — and the most widely used thing I have built.</p>
+      <p>
+        <a href="https://vanblog.mereith.com"><img alt="Docs" src="https://img.shields.io/badge/docs-vanblog.mereith.com-34e2c4?style=flat-square&labelColor=070a0e&color=238b7b"></a>
+        <img alt="Stars" src="https://img.shields.io/github/stars/Mereithhh/vanblog?style=flat-square&labelColor=070a0e&color=2d3b42">
+      </p>
     </td>
   </tr>
   <tr>
